@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>ClimateDesk v4 — Buy / Details</title>
+<style>
+:root {
+  --bg:#040404; --panel:#0d0d0d; --card:#111; --text:#c2c2c2; --muted:#8a8a8a; --heading:#f3f3f3;
+  --border:rgba(255,255,255,.10); --border2:rgba(255,255,255,.18);
+  --accent:#1ddfdb; --accent2:#ff974d;
+  --shadow:0 18px 40px rgba(0,0,0,.35);
+  --font:system-ui,-apple-system,Segoe UI,Inter,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--font);background:radial-gradient(1200px 700px at 20% -10%, rgba(29,223,219,.10), transparent 60%),
+radial-gradient(900px 600px at 90% 0%, rgba(255,151,77,.10), transparent 55%),
+var(--bg); color:var(--text);}
+a{color:inherit}
+.wrap{max-width:980px;margin:0 auto;padding:28px 18px 54px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;gap:10px;align-items:center;text-decoration:none}
+.brand img{width:42px;height:42px;object-fit:contain}
+.brand strong{color:var(--heading);letter-spacing:-.2px}
+.brand span{display:block;font-size:12px;color:var(--muted)}
+.card{margin-top:18px;background:linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.01));
+border:1px solid var(--border); border-radius:18px; box-shadow:var(--shadow); padding:18px}
+h1{color:var(--heading);letter-spacing:-.6px;font-size:34px;line-height:1.1}
+.sub{margin-top:8px;color:var(--muted);max-width:70ch}
+.grid{margin-top:16px;display:grid;grid-template-columns:repeat(12,1fr);gap:12px}
+.g6{grid-column:span 6}
+@media(max-width:860px){.g6{grid-column:span 12} h1{font-size:30px}}
+.pill{display:inline-block;border:1px solid var(--border2); padding:8px 10px;border-radius:999px;font-size:12px;color:var(--muted)}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;
+padding:12px 14px;border-radius:14px;text-decoration:none;font-weight:700;font-size:14px}
+.primary{background:linear-gradient(180deg, rgba(29,223,219,.22), rgba(29,223,219,.10)); border:1px solid rgba(29,223,219,.35); color:var(--heading)}
+.secondary{background:rgba(255,255,255,.03); border:1px solid var(--border2); color:var(--heading)}
+.small{font-size:12px;color:var(--muted);margin-top:10px}
+ul{margin-top:10px;padding-left:18px;color:var(--text)}
+li{margin:6px 0}
+.hr{height:1px;background:var(--border);margin:14px 0}
+footer{margin-top:16px;color:var(--muted);font-size:12px}
+code{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="../index.html">
+        <img src="../assets/td-stamp.png" alt="TradeDesk"/>
+        <div>
+          <strong>TradeDesk</strong>
+          <span>by Underwood Admin Co</span>
+        </div>
+      </a>
+      <a class="pill" href="../enquiry.html">Need a tailored build? → Enquire</a>
+    </div>
+
+    <div class="card">
+      <div class="pill">Pay once. Own it.</div>
+      <h1 style="margin-top:10px">ClimateDesk <span style="opacity:.65">v4</span></h1>
+      <p class="sub">Air conditioning workflow system. Service calls and installs, local-first records.</p>
+
+      <div class="btns">
+        <a class="btn primary" href="mailto:Kalebwalding17@gmail.com?subject=Purchase%3A%20ClimateDesk%20v4&body=Hi%20Kaleb%2C%0A%0AI%20want%20to%20purchase%3A%20ClimateDesk%20v4%0A%0ABuyer%20details%0A-%20Full%20name%3A%0A-%20Business%20name%3A%0A-%20ABN%20%28optional%29%3A%0A-%20State%3A%0A-%20Mobile%3A%0A-%20Email%3A%0A%0ADelivery%20%2B%20use%0A-%20Preferred%20delivery%3A%20Email%20attachment%20%2F%20Download%20link%0A-%20Intended%20use%3A%20My%20own%20business%20use%20%28yes%29%0A%0ANotes%20%2F%20requirements%20%28optional%29%3A%0A%0A----%0AIf%20I%E2%80%99m%20not%20sure%20this%20SKU%20fits%2C%20I%E2%80%99ll%20submit%20a%20tailored%20request%20via%20the%20enquiry%20page%3A%0A..%2Fenquiry.html%0A">Buy (invoice)</a>
+        <a class="btn secondary" href="../packages/climatedesk-v4.zip">Download package (ZIP)</a>
+        <a class="btn secondary" href="../apps/ClimateDesk-AirCon-v4.html">Open demo (runs locally)</a>
+      </div>
+      <div class="small">Delivery: ZIP contains the app HTML + basic docs. Data stays on your device (local browser storage).</div>
+
+      <div class="hr"></div>
+
+      <div class="grid">
+        <div class="g6">
+          <h3 style="color:var(--heading);margin-bottom:8px">Included</h3>
+          <ul>
+            <li>Jobs, clients, quoting, invoicing workflow.</li>
+            <li>Trade-domain defaults you can edit (job types, line items, rates).</li>
+            <li>Local storage (no accounts, no cloud dependency).</li>
+            <li>CSV export for records and tax time.</li>
+          </ul>
+        </div>
+        <div class="g6">
+          <h3 style="color:var(--heading);margin-bottom:8px">Use rights</h3>
+          <ul>
+            <li>You own your purchased copy of the file for your business use.</li>
+            <li>Underwood Admin Co retains IP in the design/architecture.</li>
+            <li>No resale / redistribution / rebrand without permission.</li>
+            <li>Australian Consumer Law rights remain.</li>
+          </ul>
+        </div>
+      </div>
+
+      <footer>
+        Version: <code>v4</code> • Package build: <code>2026-03-05</code>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>
